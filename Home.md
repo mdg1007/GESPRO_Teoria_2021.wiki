@@ -5,3 +5,6 @@ relacionados con ese capítulo (resúmenes, esquemas, enlaces, gráficos, etc.)
 durante el curso de referencia
 
 # Indice 
+https://github.com/mdg1007/GESPRO_Teoria_2021/wiki/1.-Introducci%C3%B3n-a-GitHub-y-su-Wiki
+https://github.com/mdg1007/GESPRO_Teoria_2021/wiki/2.-Introducci%C3%B3n-y-Manifiesto-%C3%81gil
+https://github.com/mdg1007/GESPRO_Teoria_2021/wiki/3.-Nuevo-escenario-y-Gesti%C3%B3n-de-proyectos-%C3%A1gil
